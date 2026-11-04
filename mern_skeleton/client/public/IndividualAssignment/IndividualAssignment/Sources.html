@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Services Page</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700&amp;family=Playfair+Display:wght@700&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+    rel="stylesheet" />
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+    }
+  </style>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#ea2a33",
+            "background-light": "#F5F0E8",
+            "background-dark": "#211111",
+            "text-dark": "#2C2C2C",
+            "text-light": "#F5F0E8",
+            "accent-gold": "#B9975B",
+            "accent-burgundy": "#5D1E1E"
+          },
+          fontFamily: {
+            "display": ["Plus Jakarta Sans", "sans-serif"],
+            "serif": ["Playfair Display", "serif"]
+          },
+          borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+        },
+      },
+    }
+  </script>
+  <style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display">
+  <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+    <header
+      class="sticky top-0 z-10 flex items-center justify-between bg-background-light/80 dark:bg-background-dark/80 p-4 backdrop-blur-sm">
+      <div class="flex size-10 shrink-0 items-center justify-center">
+        <a href="Homepage.html"><span class="material-symbols-outlined text-text-dark dark:text-text-light">arrow_back_ios_new</span></a>
+      </div>
+      <h1
+        class="flex-1 text-center font-serif text-2xl font-bold leading-tight tracking-[-0.015em] text-text-dark dark:text-text-light">
+        Our Services</h1>
+      <div class="size-10 shrink-0"></div>
+    </header>
+    <main class="flex flex-col gap-8 p-4">
+      <div class="flex flex-col items-stretch justify-start overflow-hidden rounded-xl bg-white/50 dark:bg-black/20">
+        <div class="w-full bg-center bg-no-repeat aspect-[16/3] bg-cover"
+          data-alt="A stunning shot of the main dining room atmosphere with elegantly set tables."
+          style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCO4YbR07i-4OXihOE02x1IWVDFR_FAZsRtVhCt354lu1g5I4TeC3n9roE98HesdrPgnnG5OGxEiHrIFHn_a5mSQaOcDsYifESO22APpeUhdUZ4nhEjM_uf670RwlOUe2ulYqYCtfVetsiG06MdHcRq3YByuh1_YqlmT6wIs1Mh7Ldr8IUMRU0I9ZRIY0SZEIMNnPG79m1jfk-vPjEyfmurdm-HP4EctcFQKEr3mUsGpiyuYg8fx03yI5JPrVV9CcqoGEd-J1H6m_1F");'>
+        </div>
+        <div class="flex w-full grow flex-col items-stretch justify-center gap-4 p-6">
+          <h2 class="font-serif text-2xl font-bold leading-tight tracking-tight text-accent-gold">In-House Dining</h2>
+          <p class="text-text-dark dark:text-text-light/80 text-base font-normal leading-normal">Experience the pinnacle
+            of culinary excellence in our elegant and ambient dining room. A perfect setting for unforgettable moments.
+          </p>
+          <a href="Reservations.html"><button
+            class="mt-2 w-full rounded-lg bg-accent-gold px-6 py-3 text-base font-bold text-white transition-opacity hover:opacity-90">Reserve
+            a Table</button></a>
+        </div>
+      </div>
+      
+      <div class="flex flex-col items-stretch justify-start overflow-hidden rounded-xl bg-white/50 dark:bg-black/20">
+        <div class="w-full bg-center bg-no-repeat aspect-[16/3] bg-cover"
+          data-alt="Professionally arranged platters of steak and appetizers at an off-site event."
+          style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB7jS_djO0ZaBeZ47nzD3IRZfldwx9F5FYsi1Yxo5NwKTZAOi3SUYVP8qokbBdUJgAraQipzAImEjAxbMeYia1jHxgRekT75XDxaxIWZINyj9P2P5pfFFJQMEcp1PRkgMLO0gWUHntH6l7bwAKx3aUqB88-vlenbeM2FhhAfrCZ0_GleRgPbm5_gZENlzaNyC6qzf0-JIMBNESgx6pNRCbYxfvZet1pt-ofbU2eO_zBeCWVFQBbKxx_300IlsiWwA3ewovRcMJ6VEpu");'>
+        </div>
+        <div class="flex w-full grow flex-col items-stretch justify-center gap-4 p-6">
+          <h2 class="font-serif text-2xl font-bold leading-tight tracking-tight text-accent-gold">Catering</h2>
+          <p class="text-text-dark dark:text-text-light/80 text-base font-normal leading-normal">Bring our premium
+            steakhouse experience to your event with our bespoke catering services, tailored to perfection.</p>
+          <a href="Menu.html"><button
+            class="mt-2 w-full rounded-lg bg-accent-gold px-6 py-3 text-base font-bold text-white transition-opacity hover:opacity-90">View
+            Catering Menu</button></a>
+        </div>
+      </div>
+      
+      <div class="flex flex-col items-stretch justify-start overflow-hidden rounded-xl bg-white/50 dark:bg-black/20">
+        <div class="w-full bg-center bg-no-repeat aspect-[16/3] bg-cover"
+          data-alt="Elegantly packaged steakhouse take-out boxes ready for pickup."
+          style='background-image: url("https://st5.depositphotos.com/1962533/65653/i/450/depositphotos_656537250-stock-photo-wooden-telephone-envelope-letter-mail.jpg");'>
+        </div>
+        <div class="flex w-full grow flex-col items-stretch justify-center gap-4 p-6">
+          <h2 class="font-serif text-2xl font-bold leading-tight tracking-tight text-accent-gold">Contact Us</h2>
+          <p class="text-text-dark dark:text-text-light/80 text-base font-normal leading-normal">We’re here to help.
+          Whether you have a question about reservations, catering, menu details, or special events, our team 
+          is ready to assist you. Reach out using the form below, and we’ll get back to you as soon as possible.
+          </p>
+          <a href="Contact.html"><button
+            class="mt-2 w-full rounded-lg bg-accent-gold px-6 py-3 text-base font-bold text-white transition-opacity hover:opacity-90">Contat Us</button></a>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+
+</html>

@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Steakhouse Homepage</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <style>
+    .font-serif {
+      font-family: 'Lora', serif;
+    }
+  </style>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#ea2a33",
+            "background-light": "#f8f6f6",
+            "background-dark": "#211111",
+          },
+          fontFamily: {
+            "display": ["Plus Jakarta Sans", "sans-serif"]
+          },
+          borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+        },
+      },
+    }
+  </script>
+  <style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display">
+  <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+    <div
+      class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10">
+      <h1
+        class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center font-serif">
+        Lemonz Shake Steak</h1>
+    </div>
+    <div class="@container">
+      <div class="@[480px]:px-4 @[480px]:py-3 px-4 py-3">
+        <div
+          class="bg-cover bg-center flex flex-col justify-end overflow-hidden @[480px]:rounded-xl rounded-xl min-h-[50vh]"
+          data-alt="A perfectly cooked medium-rare steak on a dark plate, garnished with rosemary."
+          style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0) 40%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuB48-x8Wn83erfvpULTS7pHkKbTbVRFCBZr7ddYho3IDKx1CC7lN_bJnuLsWt33g__6xXKO_jvfLvxBVZTJWg6DJTRGLT1NlHCjdKPBEXTev9DyTnmGVVrq8fVZi9uwMNC9or6Xv2q32dpNHu52_g6z7ezaxiPsGM7PqoZLkONV4AnFxsD8fJGebrP03TAweSDXfbeDKjgR633qtSb8E7b9tGIk23A4sbEoxcjn7918wElrz0Hd3BVSkipy4tLiT75iXbsFuUTQNoU5");'>
+          <div class="flex p-6">
+            <p class="text-white tracking-light text-[28px] font-bold leading-tight font-serif">Prime Cuts, Perfected.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="flex justify-center px-4">
+      <div class="flex w-full flex-1 gap-3 max-w-[480px] flex-col items-stretch py-3">
+        <button
+          class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] w-full">
+          <a href="Sources.html">View Services</a>
+        </button>
+      </div>
+    </div>
+    <h2
+      class="text-slate-900 dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5 font-serif">
+      This Week's Features</h2>
+    <div
+      class="flex overflow-x-auto [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden pl-4 pr-1">
+      <div class="flex items-stretch gap-4">
+
+        <div class="flex h-full flex-1 flex-col gap-3 rounded-lg w-60">
+          <div class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-lg"
+            data-alt="A juicy A5 Wagyu Striploin steak on a cutting board."
+            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCmVpEJm0yLyfyBj2cV8chfb3ZrVhYpicaPo7DebQdNElQNMl--qspHiXPP7-CEgwmE7fPsdM6-o7P0je1eNghS_ieWhMcMkCWNUHbo54Ej0dOIE8PhthYWAkBwcX4WuZU9dH7ObQB8Zz3mCZIUIIzgkIFmB4Ye8wUSytv6hhY8f8-FddGbI_akMTq99sfawmY6Ivrf_CslLNr2xo_8sWaWUZFFjPuc12H1Qpt16lkfFTOd2sdm1PBDLz6XqTjhMZg8BZMaHwxWi1GS");'>
+          </div>
+          <div>
+            <p class="text-slate-900 dark:text-white text-base font-medium leading-normal">A5 Wagyu Striploin</p>
+            <p class="text-slate-600 dark:text-slate-400 text-sm leading-normal">10oz, Served with Truffle Butter</p>
+          </div>
+        </div>
+
+        <div class="flex h-full flex-1 flex-col gap-3 rounded-lg w-60">
+          <div class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-lg"
+            data-alt="A broiled Atlantic lobster tail with a side of drawn butter."
+            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDnbZyfjQtF9eezx1SipAX-7vlFktGYsY017y51CFj6TIgmerEN-MoC1WDJdTvgH9HrCntiEdqaIKI_mQMPWCgPTU0ZtZn5JKQ2yuASrRDbQ_5Fy5sN31uzrNVoAC1mbpC0M1CboEvlrh-NYK_RuTtH3_pmXhq7gCalbr_Aj_WXKfUdOvhJPD9HxF1pTfaLKShM31dONn_P4_IzGpz-ugbkWp02DjqH9dbpsaXxSsiZnkWbzg1Z32IY0-43NWmMwLUJljQj8o-l9MGc");'>
+          </div>
+          <div>
+            <p class="text-slate-900 dark:text-white text-base font-medium leading-normal">Atlantic Lobster Tail</p>
+            <p class="text-slate-600 dark:text-slate-400 text-sm leading-normal">Broiled and served with drawn butter
+            </p>
+          </div>
+        </div>
+
+        <div class="flex h-full flex-1 flex-col gap-3 rounded-lg w-60">
+          <div class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-lg"
+            data-alt="A rich molten chocolate lava cake with vanilla ice cream."
+            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDtz63YxUR9b7cjb9WQBIcn9LdAGG91r3SlzOS18al46mCS1d_m1-AFDig9Oj9Dml-AYZenszlgUHDEtX8kVpMUW4sFAYs5nMOyic1LrbG1F4gfZFQJYa5OkM3ET8Vat37NM8s_w1KUIIAFc3y3Zw8s5bn2h2STo9uucmVOg_49TMUNCTzihpABW5KjOw6ksw6UBtvaAQDUXrsmULnvI12PqsF_kWxknS9vkcZ7K_NTyXGtiic-6ptAVfSZoHMchLeUc38ZRDghJwVt");'>
+          </div>
+          <div>
+            <p class="text-slate-900 dark:text-white text-base font-medium leading-normal">Molten Chocolate Lava Cake
+            </p>
+            <p class="text-slate-600 dark:text-slate-400 text-sm leading-normal">Served with vanilla bean ice cream</p>
+          </div>
+        </div>
+
+        <div class="flex h-full flex-1 flex-col gap-3 rounded-lg w-60">
+          <div class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-lg"
+            data-alt="A juicy A5 Wagyu Striploin steak on a cutting board."
+            style='background-image: url("https://cdn.sanity.io/images/dw0heewu/production/f3593c830ee46eb236dd787d4f9fd3b8568e54b5-1288x724.jpg?auto=format");'>
+          </div>
+          <div>
+            <p class="text-slate-900 dark:text-white text-base font-medium leading-normal">Signature Prime Rib</p>
+            <p class="text-slate-600 dark:text-slate-400 text-sm leading-normal">Garnished with fresh herbs and a
+              drizzle of citrus</p>
+          </div>
+        </div>
+
+        <div class="flex h-full flex-1 flex-col gap-3 rounded-lg w-60">
+          <div class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-lg"
+            data-alt="A juicy A5 Wagyu Striploin steak on a cutting board."
+            style='background-image: url("https://tastesbetterfromscratch.com/wp-content/uploads/2023/03/Chicken-Parmesan-1.jpg");'>
+          </div>
+          <div>
+            <p class="text-slate-900 dark:text-white text-base font-medium leading-normal">Chicken Parmesan</p>
+            <p class="text-slate-600 dark:text-slate-400 text-sm leading-normal">Golden-crumbled chicken cutlet</p>
+          </div>
+        </div>
+
+        <div class="flex h-full flex-1 flex-col gap-3 rounded-lg w-60">
+          <div class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-lg"
+            data-alt="A juicy A5 Wagyu Striploin steak on a cutting board."
+            style='background-image: url("https://www.charlottefashionplate.com/wp-content/uploads/2020/02/3A1D0F7D-D3C0-40A7-8B61-6D342FBD8BFD-scaled.jpg");'>
+          </div>
+          <div>
+            <p class="text-slate-900 dark:text-white text-base font-medium leading-normal">Surf and Turf</p>
+            <p class="text-slate-600 dark:text-slate-400 text-sm leading-normal">Grilled lobster tail paired with a richly marbled rib-eye steak</p>
+          </div>
+        </div>
+
+        <div class="flex h-full flex-1 flex-col gap-3 rounded-lg w-60">
+          <div class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-lg"
+            data-alt="A juicy A5 Wagyu Striploin steak on a cutting board."
+            style='background-image: url("https://noshingwiththenolands.com/wp-content/uploads/2016/05/Keg-Featured-Martinis_2016-Custom.jpg");'>
+          </div>
+          <div>
+            <p class="text-slate-900 dark:text-white text-base font-medium leading-normal">Summer Cocktails</p>
+            <p class="text-slate-600 dark:text-slate-400 text-sm leading-normal">Chilled in elegant stemmed glasses, garnished with fruits and herbs</p>
+          </div>
+        </div>
+
+        <div class="flex h-full flex-1 flex-col gap-3 rounded-lg w-60">
+          <div class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-lg"
+            data-alt="A juicy A5 Wagyu Striploin steak on a cutting board."
+            style='background-image: url("https://s3-media0.fl.yelpcdn.com/bphoto/zIUr-0B7MFZUCzfZ0YQxOg/348s.jpg");'>
+          </div>
+          <div>
+            <p class="text-slate-900 dark:text-white text-base font-medium leading-normal">Famous Calamari</p>
+            <p class="text-slate-600 dark:text-slate-400 text-sm leading-normal">Crispy platter of golden fried calamari, tossed with sliced jalapeños and peppers</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+  </div>
+  <h2
+    class="text-slate-900 dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-8 font-serif">
+    What Our Guests Are Saying</h2>
+  <div
+    class="flex overflow-x-auto [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden pl-4 pr-1">
+    <div class="flex items-stretch gap-4">
+
+      <div class="flex flex-col gap-4 rounded-lg bg-slate-100 dark:bg-slate-800/50 p-4 w-80">
+        <div class="flex items-center gap-1 text-primary">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Plain_Yellow_Star.png" alt="star"
+            class="w-5 h-5 object-contain">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Plain_Yellow_Star.png" alt="star"
+            class="w-5 h-5 object-contain">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Plain_Yellow_Star.png" alt="star"
+            class="w-5 h-5 object-contain">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Plain_Yellow_Star.png" alt="star"
+            class="w-5 h-5 object-contain">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Plain_Yellow_Star.png" alt="star"
+            class="w-5 h-5 object-contain">
+        </div>
+        <p class="text-slate-700 dark:text-slate-300 text-base font-normal leading-normal">"An unforgettable dining
+          experience. The steak was cooked to perfection and the ambiance was second to none. We will be back!"</p>
+        <p class="text-slate-900 dark:text-white text-sm font-bold leading-normal">- Aiden L.</p>
+      </div>
+
+      <div class="flex flex-col gap-4 rounded-lg bg-slate-100 dark:bg-slate-800/50 p-4 w-80">
+        <div class="flex items-center gap-1 text-primary">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Plain_Yellow_Star.png" alt="star"
+            class="w-5 h-5 object-contain">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Plain_Yellow_Star.png" alt="star"
+            class="w-5 h-5 object-contain">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Plain_Yellow_Star.png" alt="star"
+            class="w-5 h-5 object-contain">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Plain_Yellow_Star.png" alt="star"
+            class="w-5 h-5 object-contain">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Plain_Yellow_Star.png" alt="star"
+            class="w-5 h-5 object-contain">
+        </div>
+        <p class="text-slate-700 dark:text-slate-300 text-base font-normal leading-normal">"The best Wagyu I've ever
+          had. Service was impeccable from the moment we walked in. A true 5-star restaurant."</p>
+        <p class="text-slate-900 dark:text-white text-sm font-bold leading-normal">- Justin Y-P.</p>
+      </div>
+
+      <div class="flex flex-col gap-4 rounded-lg bg-slate-100 dark:bg-slate-800/50 p-4 w-80">
+        <div class="flex items-center gap-1 text-primary">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Plain_Yellow_Star.png" alt="star"
+            class="w-5 h-5 object-contain">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Plain_Yellow_Star.png" alt="star"
+            class="w-5 h-5 object-contain">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Plain_Yellow_Star.png" alt="star"
+            class="w-5 h-5 object-contain">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Plain_Yellow_Star.png" alt="star"
+            class="w-5 h-5 object-contain">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Plain_Yellow_Star.png" alt="star"
+            class="w-5 h-5 object-contain">
+        </div>
+        <p class="text-slate-700 dark:text-slate-300 text-base font-normal leading-normal">"Fine dining at its highest form. The flavors, presentation, and ambiance 
+          were all impeccable. The truffle butter on the striploin was a revelation. I can’t wait to return."</p>
+        <p class="text-slate-900 dark:text-white text-sm font-bold leading-normal">- Nicholas V.</p>
+      </div>
+
+      <div class="flex flex-col gap-4 rounded-lg bg-slate-100 dark:bg-slate-800/50 p-4 w-80">
+        <div class="flex items-center gap-1 text-primary">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Plain_Yellow_Star.png" alt="star"
+            class="w-5 h-5 object-contain">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Plain_Yellow_Star.png" alt="star"
+            class="w-5 h-5 object-contain">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Plain_Yellow_Star.png" alt="star"
+            class="w-5 h-5 object-contain">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Plain_Yellow_Star.png" alt="star"
+            class="w-5 h-5 object-contain">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Plain_Yellow_Star.png" alt="star"
+            class="w-5 h-5 object-contain">
+        </div>
+        <p class="text-slate-700 dark:text-slate-300 text-base font-normal leading-normal">"I just love the Atlantic Lobster Tail. It just reminds me so much of JYP."</p>
+        <p class="text-slate-900 dark:text-white text-sm font-bold leading-normal">- Michael S.</p>
+      </div>
+
+      <div class="flex flex-col gap-4 rounded-lg bg-slate-100 dark:bg-slate-800/50 p-4 w-80">
+        <div class="flex items-center gap-1 text-primary">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Plain_Yellow_Star.png" alt="star"
+            class="w-5 h-5 object-contain">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Plain_Yellow_Star.png" alt="star"
+            class="w-5 h-5 object-contain">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Plain_Yellow_Star.png" alt="star"
+            class="w-5 h-5 object-contain">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Plain_Yellow_Star.png" alt="star"
+            class="w-5 h-5 object-contain">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Plain_Yellow_Star.png" alt="star"
+            class="w-5 h-5 object-contain">
+        </div>
+        <p class="text-slate-700 dark:text-slate-300 text-base font-normal leading-normal">"Impeccable atmosphere, world-class service, and a menu that delivers on 
+          every promise. The Signature Prime Rib was cooked to perfection and carved tableside. Truly unforgettable."</p>
+        <p class="text-slate-900 dark:text-white text-sm font-bold leading-normal">- Phillip B.</p>
+      </div>
+
+      <div class="flex flex-col gap-4 rounded-lg bg-slate-100 dark:bg-slate-800/50 p-4 w-80">
+        <div class="flex items-center gap-1 text-primary">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Plain_Yellow_Star.png" alt="star"
+            class="w-5 h-5 object-contain">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Plain_Yellow_Star.png" alt="star"
+            class="w-5 h-5 object-contain">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Plain_Yellow_Star.png" alt="star"
+            class="w-5 h-5 object-contain">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Plain_Yellow_Star.png" alt="star"
+            class="w-5 h-5 object-contain">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Plain_Yellow_Star.png" alt="star"
+            class="w-5 h-5 object-contain">
+        </div>
+        <p class="text-slate-700 dark:text-slate-300 text-base font-normal leading-normal">"As an Chinese man, experiencing food outside of my own culture 
+          was a delight. Another factor was the fact that I was on a date with boyfriend JYP."</p>
+        <p class="text-slate-900 dark:text-white text-sm font-bold leading-normal">- Jacob G.</p>
+      </div>
+
+      <div class="flex flex-col gap-4 rounded-lg bg-slate-100 dark:bg-slate-800/50 p-4 w-80">
+        <div class="flex items-center gap-1 text-primary">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Plain_Yellow_Star.png" alt="star"
+            class="w-5 h-5 object-contain">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Plain_Yellow_Star.png" alt="star"
+            class="w-5 h-5 object-contain">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Plain_Yellow_Star.png" alt="star"
+            class="w-5 h-5 object-contain">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Plain_Yellow_Star.png" alt="star"
+            class="w-5 h-5 object-contain">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Plain_Yellow_Star.png" alt="star"
+            class="w-5 h-5 object-contain">
+        </div>
+        <p class="text-slate-700 dark:text-slate-300 text-base font-normal leading-normal">"I love it here!"</p>
+        <p class="text-slate-900 dark:text-white text-sm font-bold leading-normal">- Maria C.</p>
+      </div>
+
+      <div class="flex flex-col gap-4 rounded-lg bg-slate-100 dark:bg-slate-800/50 p-4 w-80">
+        <div class="flex items-center gap-1 text-primary">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Plain_Yellow_Star.png" alt="star"
+            class="w-5 h-5 object-contain">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Plain_Yellow_Star.png" alt="star"
+            class="w-5 h-5 object-contain">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Plain_Yellow_Star.png" alt="star"
+            class="w-5 h-5 object-contain">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Plain_Yellow_Star.png" alt="star"
+            class="w-5 h-5 object-contain">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Plain_Yellow_Star.png" alt="star"
+            class="w-5 h-5 object-contain">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Plain_Yellow_Star.png" alt="star"
+            class="w-5 h-5 object-contain">
+        </div>
+        <p class="text-slate-700 dark:text-slate-300 text-base font-normal leading-normal">"I really love the Summer Cocktails!"</p>
+        <p class="text-slate-900 dark:text-white text-sm font-bold leading-normal">- Ningy V.</p>
+      </div>
+
+    </div>
+  </div>
+  <div class="pb-24"></div>
+
+  <div
+    class="fixed bottom-0 left-0 right-0 h-20 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-t border-slate-200/50 dark:border-slate-800/50">
+    <div class="flex h-full justify-around items-center px-2">
+      <a class="flex flex-col items-center justify-center gap-1 text-primary w-full" href="#">
+        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">Home</span>
+        <span class="text-xs font-bold">Home</span>
+      </a>
+      <a href="Menu.html" class="flex flex-col items-center justify-center gap-1 text-slate-500 dark:text-slate-400 w-full" href="#">
+        <span class="material-symbols-outlined">Restaurant Menu</span>
+        <span class="text-xs font-medium">Menu</span>
+      </a>
+      <a href="Reservations.html" class="flex flex-col items-center justify-center gap-1 text-slate-500 dark:text-slate-400 w-full" href="#">
+        <span class="material-symbols-outlined">Calendar Month</span>
+        <span class="text-xs font-medium">Reservations</span>
+      </a>
+      <a href="Contact.html" class="flex flex-col items-center justify-center gap-1 text-slate-500 dark:text-slate-400 w-full" href="#">
+        <span class="material-symbols-outlined">Locations</span>
+        <span class="text-xs font-medium">Contact</span>
+      </a>
+    </div>
+  </div>
+  </div>
+</body>
+
+</html>
