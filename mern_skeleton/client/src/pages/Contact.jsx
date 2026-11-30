@@ -1,7 +1,7 @@
+
 import { useState } from "react";
 
 function Contact() {
-
     const [formData, setFormData] = useState({
         firstName: "",
         lastName: "",
@@ -10,6 +10,9 @@ function Contact() {
         message: ""
     });
 
+    const [error, setError] = useState("");
+    const [success, setSuccess] = useState("");
+
     const handleChange = (event) => {
         setFormData({
             ...formData,
@@ -17,29 +20,51 @@ function Contact() {
         });
     };
 
-    const handleSubmit = (event) => {
+    const handleSubmit = async (event) => {
         event.preventDefault();
+        setError("");
+        setSuccess("");
 
-        console.log(formData);
+        try {
+            const response = await fetch("/api/contacts", {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify({
+                    firstname: formData.firstName,
+                    lastname: formData.lastName,
+                    phone: formData.phone,
+                    email: formData.email,
+                    message: formData.message
+                })
+            });
 
-        alert("Thank you! Your message has been submitted.");
+            const data = await response.json();
 
-        setFormData({
-            firstName: "",
-            lastName: "",
-            phone: "",
-            email: "",
-            message: ""
-        });
+            if (!response.ok) {
+                throw new Error(data.error || "Unable to submit your message.");
+            }
+
+            setSuccess("Thank you! Your message has been submitted.");
+
+            setFormData({
+                firstName: "",
+                lastName: "",
+                phone: "",
+                email: "",
+                message: ""
+            });
+        } catch (error) {
+            setError(error.message);
+        }
     };
 
     return (
         <main className="page">
-
             <h1>Contact Me</h1>
 
             <form onSubmit={handleSubmit}>
-
                 <label>First Name</label>
                 <input
                     type="text"
@@ -87,9 +112,10 @@ function Contact() {
                 <button type="submit">
                     Send Message
                 </button>
-
             </form>
 
+            {success && <p>{success}</p>}
+            {error && <p>{error}</p>}
         </main>
     );
 }

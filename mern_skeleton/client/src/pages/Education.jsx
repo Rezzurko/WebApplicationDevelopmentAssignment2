@@ -1,84 +1,57 @@
+
+import { useEffect, useState } from "react";
+
 function Education() {
+    const [education, setEducation] = useState([]);
+    const [loading, setLoading] = useState(true);
+    const [error, setError] = useState("");
+
+    useEffect(() => {
+        const fetchEducation = async () => {
+            try {
+                const response = await fetch("/api/education");
+                const data = await response.json();
+
+                if (!response.ok) {
+                    throw new Error(data.error || "Unable to load education.");
+                }
+
+                setEducation(data);
+            } catch (error) {
+                setError(error.message);
+            } finally {
+                setLoading(false);
+            }
+        };
+
+        fetchEducation();
+    }, []);
+
     return (
         <main className="page">
-
             <h1>Education</h1>
 
-            <section className="education-item">
-                <h2>Centennial College</h2>
+            {loading && <p>Loading education...</p>}
 
-                <p>
-                    Computer Programming / Software Development
-                </p>
+            {error && <p>{error}</p>}
 
-                <p>
-                    2027 - Present
-                </p>
-            </section>
+            {!loading && !error && education.length === 0 && (
+                <p>No education records available.</p>
+            )}
 
-            <section className="education-item">
-                <h2>High School</h2>
+            {education.map((item) => (
+                <section className="education-item" key={item._id}>
+                    <h2>{item.title}</h2>
 
-                <p>
-                    Ontario Secondary School Diploma
-                </p>
+                    <p>{item.description}</p>
 
-                <p>
-                    Graduation Year: 2025
-                </p>
-            </section>
-
-            <h1>Achievements</h1>
-
-            <section className="education-item">
-                <h2>Ontario Scholar</h2>
-
-                <p>
-                    Achieved by earning an average of 90% or higher from grades 9 to 12
-                </p>
-
-                <p>
-                    Year of Obtainment: 2025
-                </p>
-            </section>
-
-            <section className="education-item">
-                <h2>Honour Roll Status</h2>
-
-                <p>
-                    Achieved by earning an average of 85% or higher in the span of one year
-                </p>
-
-                <p>
-                    Year of Obtainment: 2020 - 2025
-                </p>
-            </section>
-
-            <section className="education-item">
-                <h2>Highest Grade in Math</h2>
-
-                <p>
-                    Achieved by earning the highest grade in the Math course of the year
-                </p>
-
-                <p>
-                    Year of Obtainment: 2022
-                </p>
-            </section>
-
-            <section className="education-item">
-                <h2>Highest Grade in Religion</h2>
-
-                <p>
-                    Achieved by earning the highest grade in the Religion course of the year
-                </p>
-
-                <p>
-                    Year of Obtainment: 2023
-                </p>
-            </section>
-
-
+                    <p>
+                        {item.completion
+                            ? new Date(item.completion).toLocaleDateString()
+                            : ""}
+                    </p>
+                </section>
+            ))}
         </main>
     );
 }

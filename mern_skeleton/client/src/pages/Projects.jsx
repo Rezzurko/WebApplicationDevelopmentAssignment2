@@ -1,48 +1,59 @@
-import restaurant from "../assets/restaurant.png";
+
+import { useEffect, useState } from "react";
 
 function Projects() {
-    const projects = [
-        {
-            title: "Restaurant Website",
-            image: restaurant,
-            description:
-                "A restaurant website created using HTML and CSS. I created this in my first semester of college to learn the basics of web development.",
-            link: "/IndividualAssignment/IndividualAssignment/Homepage.html"
-        }
-    ];
+    const [projects, setProjects] = useState([]);
+    const [loading, setLoading] = useState(true);
+    const [error, setError] = useState("");
+
+    useEffect(() => {
+        const fetchProjects = async () => {
+            try {
+                const response = await fetch("/api/projects");
+                const data = await response.json();
+
+                if (!response.ok) {
+                    throw new Error(data.error || "Unable to load projects.");
+                }
+
+                setProjects(data);
+            } catch (error) {
+                setError(error.message);
+            } finally {
+                setLoading(false);
+            }
+        };
+
+        fetchProjects();
+    }, []);
 
     return (
         <main className="page">
-
             <h1>My Projects</h1>
 
+            {loading && <p>Loading projects...</p>}
+
+            {error && <p>{error}</p>}
+
+            {!loading && !error && projects.length === 0 && (
+                <p>No projects available.</p>
+            )}
+
             <div className="projects">
-
                 {projects.map((project) => (
-                    <div className="project-card" key={project.title}>
-
-                        <img
-                            src={project.image}
-                            alt={project.title}
-                        />
-
+                    <div className="project-card" key={project._id}>
                         <h2>{project.title}</h2>
 
                         <p>{project.description}</p>
 
-                        <a
-                            href={project.link}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-                            View Website
-                        </a>
-
+                        <p>
+                            {project.completion
+                                ? new Date(project.completion).toLocaleDateString()
+                                : ""}
+                        </p>
                     </div>
                 ))}
-
             </div>
-
         </main>
     );
 }
