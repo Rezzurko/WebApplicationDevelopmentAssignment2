@@ -1,5 +1,6 @@
 
 import { useEffect, useState } from "react";
+import "./Projects.css";
 
 function Projects() {
     const [projects, setProjects] = useState([]);
@@ -27,26 +28,38 @@ function Projects() {
         fetchProjects();
     }, []);
 
+    const preferredProjects = ["MyPortfolio", "FridgeRescue"];
+
+    const displayedProjects = projects
+        .filter((project) => preferredProjects.includes(project.title))
+        .sort(
+            (a, b) =>
+                preferredProjects.indexOf(a.title) -
+                preferredProjects.indexOf(b.title)
+        );
+
     return (
-        <main className="page">
+        <main className="page projects-page">
             <h1>My Projects</h1>
 
             {loading && <p>Loading projects...</p>}
 
             {error && <p>{error}</p>}
 
-            {!loading && !error && projects.length === 0 && (
+            {!loading && !error && displayedProjects.length === 0 && (
                 <p>No projects available.</p>
             )}
 
             <div className="projects">
-                {projects.map((project) => (
+                {displayedProjects.map((project) => (
                     <div className="project-card" key={project._id}>
                         <h2>{project.title}</h2>
 
-                        <p>{project.description}</p>
+                        <p className="project-description">
+                            {project.description}
+                        </p>
 
-                        <p>
+                        <p className="project-completion">
                             {project.completion
                                 ? new Date(project.completion).toLocaleDateString()
                                 : ""}

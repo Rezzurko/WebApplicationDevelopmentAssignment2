@@ -1,0 +1,89 @@
+
+.projects-page {
+    width: 100%;
+    max-width: 1250px;
+    min-height: calc(100vh - 100px);
+    margin: 0 auto;
+    padding: 60px 35px;
+    display: block;
+    text-align: center;
+}
+
+.projects-page h1 {
+    font-size: 42px;
+    margin-bottom: 45px;
+}
+
+.projects-page .projects {
+    width: 100%;
+    max-width: 1150px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+    align-items: stretch;
+}
+
+.projects-page .project-card {
+    width: 100%;
+    min-height: 260px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    background: #fff;
+    border: 1px solid #e5e5e5;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.projects-page .project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+}
+
+.projects-page .project-card h2 {
+    font-size: 23px;
+    margin: 0 0 18px;
+}
+
+.projects-page .project-card .project-description {
+    max-width: none;
+    font-size: 16px;
+    line-height: 1.7;
+    color: #555;
+    margin: 0 0 25px;
+    flex-grow: 1;
+}
+
+.projects-page .project-card .project-completion {
+    max-width: none;
+    font-size: 14px;
+    color: #888;
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+    margin: 0;
+}
+
+@media (max-width: 900px) {
+    .projects-page .projects {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .projects-page {
+        padding: 35px 20px;
+    }
+
+    .projects-page h1 {
+        font-size: 32px;
+        margin-bottom: 30px;
+    }
+
+    .projects-page .projects {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
