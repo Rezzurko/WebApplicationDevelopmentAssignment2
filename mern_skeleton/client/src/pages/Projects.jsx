@@ -1,5 +1,6 @@
 
 import { useEffect, useState } from "react";
+import API_URL from "../api";
 import "./Projects.css";
 
 function Projects() {
@@ -10,7 +11,7 @@ function Projects() {
     useEffect(() => {
         const fetchProjects = async () => {
             try {
-                const response = await fetch("/api/projects");
+                const response = await fetch(`${API_URL}/api/projects`);
                 const data = await response.json();
 
                 if (!response.ok) {

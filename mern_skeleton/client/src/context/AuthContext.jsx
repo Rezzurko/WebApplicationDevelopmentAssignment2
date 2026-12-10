@@ -1,5 +1,6 @@
 
 import { createContext, useContext, useState } from "react";
+import API_URL from "../api";
 
 const AuthContext = createContext();
 
@@ -22,7 +23,7 @@ export function AuthProvider({ children }) {
 
     const signout = async () => {
         try {
-            await fetch("/auth/signout");
+            await fetch(`${API_URL}/auth/signout`);
         } catch (error) {
             console.error("Sign out error:", error);
         }

@@ -1,6 +1,7 @@
 
 import { useEffect, useState } from "react";
 import { useAuth } from "../context/AuthContext";
+import API_URL from "../api";
 
 const sections = {
     education: {
@@ -40,7 +41,7 @@ function Admin() {
         setError("");
 
         try {
-            const response = await fetch(currentSection.endpoint);
+            const response = await fetch(`${API_URL}${currentSection.endpoint}`);
             const data = await response.json();
 
             if (!response.ok) {
@@ -93,8 +94,8 @@ function Admin() {
         setSuccess("");
 
         const url = editingId
-            ? `${currentSection.endpoint}/${editingId}`
-            : currentSection.endpoint;
+            ? `${API_URL}${currentSection.endpoint}/${editingId}`
+            : `${API_URL}${currentSection.endpoint}`;
 
         try {
             const response = await fetch(url, {
@@ -129,7 +130,7 @@ function Admin() {
         setSuccess("");
 
         try {
-            const response = await fetch(`${currentSection.endpoint}/${id}`, {
+            const response = await fetch(`${API_URL}${currentSection.endpoint}/${id}`, {
                 method: "DELETE",
                 headers: {
                     "Authorization": `Bearer ${token}`

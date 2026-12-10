@@ -1,5 +1,6 @@
 
 import { useEffect, useState } from "react";
+import API_URL from "../api";
 import "./Education.css";
 
 function Education() {
@@ -10,7 +11,7 @@ function Education() {
     useEffect(() => {
         const fetchEducation = async () => {
             try {
-                const response = await fetch("/api/education");
+                const response = await fetch(`${API_URL}/api/education`);
                 const data = await response.json();
 
                 if (!response.ok) {

@@ -2,6 +2,7 @@
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { useAuth } from "../context/AuthContext";
+import API_URL from "../api";
 
 function Signin() {
     const [values, setValues] = useState({
@@ -25,7 +26,7 @@ function Signin() {
         setError("");
 
         try {
-            const response = await fetch("/auth/signin", {
+            const response = await fetch(`${API_URL}/auth/signin`, {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json"

@@ -1,5 +1,6 @@
 
 import { useState } from "react";
+import API_URL from "../api";
 
 function Contact() {
     const [formData, setFormData] = useState({
@@ -26,7 +27,7 @@ function Contact() {
         setSuccess("");
 
         try {
-            const response = await fetch("/api/contacts", {
+            const response = await fetch(`${API_URL}/api/contacts`, {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json"
