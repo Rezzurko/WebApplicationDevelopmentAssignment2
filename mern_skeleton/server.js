@@ -9,6 +9,7 @@ mongoose
   .connect(config.mongoUri)
   .then(() => {
     console.log("Connected to the database!");
+    console.log("Connected database:", mongoose.connection.name);
   })
   .catch((err) => {
     console.error("MongoDB connection failed:");
